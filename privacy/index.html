@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách quyền riêng tư – CaloScan Privacy Policy</title>
+  <meta name="description" content="Chính sách quyền riêng tư chính thức của ứng dụng CaloScan (tiếng Việt và tiếng Anh). Official Privacy Policy for the CaloScan Android app." />
+  <link rel="canonical" href="https://caloscan.ap.vn/privacy/" />
+  <link rel="icon" type="image/jpeg" href="../assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4fbf7;
+      --surface: #ffffff;
+      --ink: #0f291e;
+      --ink-muted: #456357;
+      --green: #00915e;
+      --green-dark: #007249;
+      --green-soft: #dcf5e8;
+      --border: #d5ece0;
+      --shadow-sm: 0 4px 18px rgba(15, 41, 30, 0.05);
+      --max: 860px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--green-dark); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--green); }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(244, 251, 247, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.12rem;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+    }
+    .lang-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .pill:hover {
+      border-color: var(--green);
+      color: var(--green-dark);
+    }
+    .pill-primary {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+    }
+    .pill-primary:hover {
+      background: var(--green-dark);
+      color: #fff;
+    }
+
+    main {
+      padding: 36px 0 64px;
+    }
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 44px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 28px;
+    }
+    .doc-badge {
+      display: inline-block;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 3.2vw, 2.15rem);
+      line-height: 1.25;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .updated {
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+      margin-bottom: 14px;
+    }
+    .lang-note {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin-bottom: 26px;
+    }
+    h2 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      padding-top: 18px;
+      border-top: 1px solid #ebf5ef;
+      color: var(--ink);
+    }
+    h2:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-top: 16px;
+      margin-bottom: 8px;
+      color: var(--green-dark);
+    }
+    p {
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+    ul {
+      margin: 8px 0 14px 22px;
+    }
+    li {
+      margin-bottom: 8px;
+      font-size: 0.96rem;
+    }
+    .contact-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-top: 8px;
+    }
+    .contact-box p { margin-bottom: 6px; }
+    .contact-box p:last-child { margin-bottom: 0; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 36px;
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      font-weight: 600;
+    }
+    .footer-links a {
+      text-decoration: none;
+      color: var(--ink-muted);
+    }
+    .footer-links a:hover { color: var(--green-dark); }
+
+    @media (max-width: 680px) {
+      .doc-card {
+        padding: 26px 20px;
+        border-radius: 18px;
+      }
+      .pill {
+        padding: 6px 11px;
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../">
+        <img src="../assets/logo.jpg" alt="CaloScan" />
+        <span>CaloScan</span>
+      </a>
+      <nav class="lang-nav" aria-label="Chuyển ngôn ngữ">
+        <a class="pill pill-primary" href="#vi">Tiếng Việt</a>
+        <a class="pill" href="#en">English</a>
+        <a class="pill" href="../">Trang chủ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- VIETNAMESE VERSION -->
+    <article id="vi" class="doc-card" lang="vi">
+      <span class="doc-badge">Tiếng Việt</span>
+      <h1>Chính sách quyền riêng tư của CaloScan</h1>
+      <p class="updated">Cập nhật lần cuối: 01/01/2027</p>
+      <div class="lang-note">
+        The English version is below the Vietnamese version. <a href="#en">Jump to English →</a>
+      </div>
+
+      <h2>1. Giới thiệu</h2>
+      <p>CaloScan là ứng dụng Android giúp nhận diện món ăn, đồ uống qua ảnh, ước tính calo, gợi ý lượng calo hằng ngày và hướng dẫn luyện tập. Ứng dụng do nhà phát triển chihai (Việt Nam) cung cấp.</p>
+      <p>Chính sách này cho biết CaloScan xử lý dữ liệu nào, dùng vào việc gì, chia sẻ với ai và bạn có những lựa chọn nào. Bạn không cần đăng ký hay đăng nhập tài khoản để dùng CaloScan. Ứng dụng không có máy chủ riêng để lưu dữ liệu của bạn.</p>
+      <p>Nội dung dưới đây áp dụng cho phiên bản 1.0.9 trở lên. Các phiên bản cũ hơn có thể dùng thêm Google AdMob để hiển thị quảng cáo biểu ngữ. AdMob thu thập vị trí ước chừng, tương tác với ứng dụng, thông tin chẩn đoán, nhật ký sự cố và mã nhận dạng thiết bị. Các phiên bản này cũng chưa có các câu hỏi đồng ý ở mục 3 và mục 4. Bạn nên cập nhật ứng dụng lên phiên bản mới nhất.</p>
+
+      <h2>2. Dữ liệu bạn chủ động cung cấp</h2>
+      <p>Bạn tự quyết định có cung cấp các dữ liệu dưới đây hay không. Nếu không cung cấp, tính năng tương ứng có thể không hoạt động.</p>
+      <ul>
+        <li><strong>Ảnh:</strong> ảnh món ăn, đồ uống bạn chụp hoặc chọn từ thư viện.</li>
+        <li><strong>Nội dung bạn nhập:</strong> tên món ăn, đồ uống, thành phần và ghi chú.</li>
+        <li><strong>Thông tin cá nhân:</strong> tên, tuổi và giới tính.</li>
+        <li><strong>Thông tin sức khỏe:</strong> chiều cao, cân nặng, lịch sử cân nặng, mục tiêu calo và nước, lịch sử bữa ăn.</li>
+        <li><strong>Thông tin thể dục:</strong> mức độ vận động.</li>
+      </ul>
+      <p>Các dữ liệu này chỉ được dùng cho chức năng của ứng dụng: nhận diện món ăn, ước tính calo và dinh dưỡng, tính lượng calo đề xuất. Chúng tôi không dùng các dữ liệu này để quảng cáo và không bán chúng.</p>
+
+      <h2>3. Quảng cáo</h2>
+      <p>CaloScan hiển thị quảng cáo cho người dùng miễn phí qua Unity LevelPlay và Unity Ads. Có hai loại: quảng cáo biểu ngữ và quảng cáo bạn có thể chọn xem để nhận thêm lượt quét. Ứng dụng không tải quảng cáo cho người dùng Premium.</p>
+      <p>Khi hoạt động, các dịch vụ này có thể tự động thu thập và chia sẻ:</p>
+      <ul>
+        <li><strong>Vị trí ước chừng</strong>, có thể được suy ra từ địa chỉ IP.</li>
+        <li><strong>Tương tác và hoạt động trong ứng dụng</strong>, như thời gian sử dụng, xem hoặc chạm vào quảng cáo.</li>
+        <li><strong>Thông tin chẩn đoán</strong>, như hiệu suất của ứng dụng.</li>
+        <li><strong>Mã nhận dạng thiết bị hoặc mã nhận dạng khác</strong>, như mã nhận dạng cho quảng cáo của Android.</li>
+        <li><strong>Mã nhận dạng cá nhân và lịch sử mua hàng</strong>, theo khai báo của Unity Ads.</li>
+      </ul>
+      <p>Các dữ liệu này được dùng để quảng cáo hoặc tiếp thị, phân tích, vận hành quảng cáo trong ứng dụng, chống lừa đảo, bảo mật và tuân thủ quy định. CaloScan không gửi ảnh món ăn, tên hoặc thông tin sức khỏe của bạn cho Unity.</p>
+
+      <h3>Người dùng ở Khu vực Kinh tế Châu Âu, Anh và Thụy Sĩ</h3>
+      <p>Ứng dụng hỏi ý kiến bạn trước khi khởi động Unity LevelPlay. Để biết có cần hỏi hay không, ứng dụng xem quốc gia của mạng di động, quốc gia của SIM và múi giờ. Việc kiểm tra này chỉ diễn ra trên điện thoại.</p>
+      <ul>
+        <li><strong>Nếu bạn đồng ý:</strong> Unity và các đối tác quảng cáo có thể lưu và đọc dữ liệu trên thiết bị, như mã quảng cáo, địa chỉ IP và cách bạn tương tác với quảng cáo. Họ dùng dữ liệu này để chọn quảng cáo phù hợp với bạn, đo hiệu quả và chống gian lận.</li>
+        <li><strong>Nếu bạn từ chối hoặc chưa trả lời:</strong> Unity LevelPlay không khởi động và ứng dụng không tải quảng cáo. Bạn vẫn có 5 lượt quét miễn phí mỗi ngày, nhưng không thể nhận thêm lượt bằng cách xem quảng cáo.</li>
+        <li><strong>Nếu bạn muốn đổi lựa chọn:</strong> mở Cài đặt, chọn <strong>Tùy chọn quyền riêng tư</strong>. Khi bạn chuyển sang từ chối, biểu ngữ ẩn ngay và ứng dụng ngừng tải quảng cáo mới. Nếu LevelPlay đang chạy, ứng dụng báo cho dịch vụ này rằng bạn đã rút lại sự đồng ý. Từ lần mở ứng dụng sau, LevelPlay không khởi động.</li>
+      </ul>
+      <p>Lựa chọn của bạn và thời điểm chọn chỉ được lưu trên điện thoại. Người dùng Premium không được hỏi khi mở ứng dụng vì ứng dụng không tải quảng cáo cho họ.</p>
+      <p>Danh sách đối tác quảng cáo nằm ở mục 13 trong <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Unity dành cho người dùng ứng dụng</a>.</p>
+
+      <h3>Người dùng ở các nước khác</h3>
+      <p>Ứng dụng không hiện biểu mẫu và yêu cầu Unity chỉ hiển thị quảng cáo không cá nhân hóa. Các dịch vụ quảng cáo vẫn có thể thu thập dữ liệu nêu ở đầu mục này.</p>
+
+      <h2>4. Xử lý bằng Google Gemini</h2>
+      <p>CaloScan gửi dữ liệu từ điện thoại đến Google Gemini qua Firebase AI Logic, một dịch vụ của Google, trong các trường hợp sau:</p>
+      <ul>
+        <li><strong>Khi bạn quét món ăn:</strong> ảnh đã được thu nhỏ, tên món bạn nhập (nếu có) và ngôn ngữ đang chọn.</li>
+        <li><strong>Khi bạn tính lượng calo đề xuất:</strong> tên, giới tính, tuổi, chiều cao, cân nặng hiện tại, mức độ vận động và ngôn ngữ đang chọn. Ở Khu vực Kinh tế Châu Âu, Anh và Thụy Sĩ, ứng dụng chỉ gửi khi bạn đồng ý.</li>
+        <li><strong>Khi bạn đổi sang ngôn ngữ cần AI dịch:</strong> văn bản giao diện hoặc nội dung kết quả gần nhất, như tên món, thành phần và lời khuyên.</li>
+      </ul>
+      <p>Để ngăn truy cập trái phép vào dịch vụ AI, ứng dụng dùng Firebase App Check với reCAPTCHA Enterprise của Google. Công cụ này có thể xử lý địa chỉ IP, mã nhận dạng thiết bị, thông tin về tính toàn vẹn của thiết bị, tương tác với ứng dụng và thông tin về một số ứng dụng đã cài trên điện thoại. Dữ liệu này được dùng để phát hiện lạm dụng và bảo mật.</p>
+      <p>Google có thể lưu và ghi nhật ký nội dung bạn gửi đến Gemini để phát hiện lạm dụng và tuân thủ pháp luật. CaloScan dùng dịch vụ trả phí của Gemini API. Theo điều khoản của dịch vụ này, Google không dùng nội dung bạn gửi và kết quả trả về để cải thiện sản phẩm của họ.</p>
+      <p>Bạn không nên gửi ảnh có khuôn mặt, giấy tờ hoặc thông tin riêng tư không liên quan đến món ăn. Ở ô tên, bạn có thể dùng biệt danh thay cho tên thật.</p>
+      <p>Xem thêm <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Điều khoản của Gemini API</a>.</p>
+
+      <h3>Đồng ý gửi số đo cơ thể ở Khu vực Kinh tế Châu Âu, Anh và Thụy Sĩ</h3>
+      <p>Lần đầu bạn bấm Tính toán để nhận lượng calo đề xuất, ứng dụng hỏi bạn có đồng ý gửi tên, tuổi, giới tính, chiều cao, cân nặng và mức độ vận động đến Google Gemini hay không. Chiều cao và cân nặng có thể được coi là dữ liệu sức khỏe.</p>
+      <ul>
+        <li><strong>Nếu bạn đồng ý:</strong> ứng dụng gửi các dữ liệu này đến Gemini để tính lượng calo đề xuất.</li>
+        <li><strong>Nếu bạn từ chối:</strong> ứng dụng tính bằng công thức có sẵn trên điện thoại và không gửi các dữ liệu này đến Gemini. Ứng dụng cũng không gửi lời khuyên calo đã lưu đến Gemini để dịch khi bạn đổi ngôn ngữ.</li>
+        <li><strong>Nếu bạn đóng câu hỏi mà chưa chọn:</strong> ứng dụng không tính và không gửi các dữ liệu này.</li>
+        <li><strong>Nếu bạn muốn đổi lựa chọn:</strong> mở Cài đặt, chọn <strong>Tùy chọn quyền riêng tư</strong>. Khi bạn rút lại sự đồng ý, ứng dụng ngừng gửi các dữ liệu này từ lúc đó. Việc này không xóa dữ liệu đã gửi trước đó.</li>
+      </ul>
+      <p>Lựa chọn của bạn và thời điểm chọn chỉ được lưu trên điện thoại. Lựa chọn này không áp dụng cho ảnh món ăn bạn chọn để quét.</p>
+
+      <h2>5. Bên nhận dữ liệu</h2>
+      <ul>
+        <li><strong>Google Gemini và Firebase</strong> nhận dữ liệu ở mục 4 để thực hiện chức năng bạn yêu cầu và bảo vệ dịch vụ. Xem <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">quyền riêng tư và bảo mật trong Firebase</a>.</li>
+        <li><strong>Unity LevelPlay, Unity Ads và các đối tác quảng cáo của Unity</strong> nhận dữ liệu ở mục 3 để hiển thị và đo lường quảng cáo. Xem <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Unity dành cho người dùng ứng dụng</a>.</li>
+        <li><strong>YouTube</strong> cung cấp danh sách và video ở tab Luyện tập. Khi bạn mở tab này, YouTube nhận địa chỉ IP của thiết bị. Khi bạn phát video, ứng dụng tải trình phát của YouTube và YouTube có thể đặt cookie. CaloScan không gửi tên, ảnh hoặc thông tin cơ thể của bạn cho YouTube.</li>
+        <li><strong>Google Play</strong> kiểm tra bản cập nhật khi bạn mở ứng dụng và xử lý việc mua gói Premium.</li>
+      </ul>
+      <p>Chúng tôi cũng có thể cung cấp dữ liệu khi pháp luật yêu cầu. Xem thêm <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</p>
+
+      <h2>6. Gói CaloScan Premium</h2>
+      <p>CaloScan Premium là gói thuê bao theo tháng hoặc theo năm, tự động gia hạn cho đến khi bạn hủy. Ứng dụng không tải quảng cáo cho người dùng Premium. Giá được hiển thị trước khi bạn mua.</p>
+      <p>Google Play xử lý thanh toán. CaloScan không nhận số thẻ hoặc thông tin ngân hàng của bạn. Ứng dụng chỉ nhận thông tin giao dịch cần thiết từ Google Play, như trạng thái gói và mã giao dịch, để mở quyền lợi Premium.</p>
+      <p>Bạn có thể hủy gói trong mục Gói thuê bao của Google Play. Gỡ ứng dụng không tự động hủy gói.</p>
+
+      <h2>7. Quyền truy cập máy ảnh và ảnh</h2>
+      <p>Máy ảnh được dùng để chụp món ăn, đồ uống. Bạn cũng có thể chọn ảnh có sẵn trên điện thoại. Chỉ ảnh bạn chọn để phân tích mới được gửi đi. Bạn có thể thay đổi quyền của ứng dụng trong phần Cài đặt của Android.</p>
+
+      <h2>8. Lưu trữ và xóa dữ liệu</h2>
+      <ul>
+        <li><strong>Trên điện thoại:</strong> ứng dụng lưu hồ sơ và kết quả calo đề xuất, lịch sử bữa ăn kèm ảnh bạn đã lưu, lịch sử cân nặng, ngôn ngữ đang chọn, số lượt quét còn lại, trạng thái Premium, lựa chọn về quảng cáo và về việc gửi số đo cơ thể kèm thời điểm chọn, và khóa Gemini API nếu bạn từng nhập ở phiên bản cũ. Dữ liệu nằm trong vùng nhớ riêng của ứng dụng.</li>
+        <li><strong>Thời gian lưu trên điện thoại:</strong> không giới hạn, cho đến khi bạn xóa dữ liệu ứng dụng trong phần Cài đặt của Android hoặc gỡ ứng dụng. Ứng dụng không tự xóa dữ liệu theo ngày.</li>
+        <li><strong>Bản sao lưu:</strong> nếu bạn bật tính năng sao lưu của Android, hệ điều hành có thể sao lưu dữ liệu ứng dụng vào Google Drive của chính bạn. Bạn có thể tắt sao lưu hoặc xóa bản sao lưu trong phần cài đặt của Android và Google Drive.</li>
+        <li><strong>Tại Google:</strong> thời gian lưu và việc xóa dữ liệu ở Gemini, Firebase, YouTube và Google Play tuân theo điều khoản và chính sách của Google.</li>
+        <li><strong>Tại Unity:</strong> thời gian lưu và việc xóa dữ liệu ở LevelPlay và Unity Ads tuân theo chính sách của Unity.</li>
+      </ul>
+
+      <h2>9. Bảo mật</h2>
+      <p>Dữ liệu được mã hóa khi truyền qua mạng. Tuy vậy, không có hệ thống nào an toàn tuyệt đối, nên bạn hãy cân nhắc trước khi gửi thông tin nhạy cảm.</p>
+
+      <h2>10. Quyền và lựa chọn của bạn</h2>
+      <ul>
+        <li><strong>Xóa dữ liệu trên điện thoại:</strong> xóa dữ liệu ứng dụng trong phần Cài đặt của Android hoặc gỡ ứng dụng.</li>
+        <li><strong>Câu hỏi và yêu cầu về dữ liệu:</strong> gửi email đến <a href="mailto:ds.nguyenchihai@gmail.com">ds.nguyenchihai@gmail.com</a>. Chúng tôi không giữ bản sao dữ liệu của bạn trên máy chủ riêng, nên không thể xem hoặc xóa dữ liệu trên điện thoại của bạn từ xa. Chúng tôi sẽ hướng dẫn bạn cách xóa và cách liên hệ với Google hoặc Unity về dữ liệu do họ xử lý.</li>
+        <li><strong>Ngừng gửi dữ liệu cho AI:</strong> không chụp, không tải ảnh lên hoặc không nhập thông tin cơ thể. Ở Khu vực Kinh tế Châu Âu, Anh và Thụy Sĩ, bạn có thể từ chối gửi số đo cơ thể trong Cài đặt của CaloScan, mục <strong>Tùy chọn quyền riêng tư</strong>.</li>
+        <li><strong>Kiểm soát quảng cáo:</strong> đặt lại hoặc xóa mã nhận dạng cho quảng cáo trong phần Cài đặt của Android. Bạn cũng có thể bấm biểu tượng quyền riêng tư trên quảng cáo của Unity để xem dữ liệu và các lựa chọn. Ở Khu vực Kinh tế Châu Âu, Anh và Thụy Sĩ, bạn có thể đổi lựa chọn trong Cài đặt của CaloScan, mục <strong>Tùy chọn quyền riêng tư</strong>.</li>
+      </ul>
+
+      <h2>11. Thông tin thêm cho người dùng ở Châu Âu, Anh và Thụy Sĩ</h2>
+      <ul>
+        <li><strong>Bên chịu trách nhiệm về ứng dụng:</strong> nhà phát triển chihai, theo thông tin liên hệ ở mục 15. Unity và Google tự chịu trách nhiệm về phần dữ liệu họ xử lý cho mục đích riêng của họ.</li>
+        <li><strong>Cơ sở xử lý dữ liệu:</strong> quảng cáo và việc gửi số đo cơ thể đến Gemini dựa trên sự đồng ý của bạn. Dữ liệu khác gửi đến Gemini, như ảnh món ăn, chỉ được xử lý để thực hiện chức năng bạn yêu cầu. Việc chống lạm dụng nhằm bảo vệ dịch vụ.</li>
+        <li><strong>Rút lại sự đồng ý:</strong> bạn có thể rút lại sự đồng ý về quảng cáo hoặc về số đo cơ thể bất cứ lúc nào trong Cài đặt, mục <strong>Tùy chọn quyền riêng tư</strong>. Việc này không ảnh hưởng đến những gì đã xử lý trước đó.</li>
+        <li><strong>Chuyển dữ liệu ra nước ngoài:</strong> Google và Unity có thể xử lý dữ liệu ở ngoài quốc gia của bạn, gồm cả Hoa Kỳ, theo các biện pháp bảo vệ nêu trong chính sách của họ.</li>
+        <li><strong>Quyền của bạn:</strong> bạn có thể yêu cầu truy cập, sửa, xóa, hạn chế xử lý, phản đối hoặc chuyển dữ liệu theo luật áp dụng. Bạn cũng có thể khiếu nại với cơ quan bảo vệ dữ liệu ở nơi bạn sống.</li>
+        <li><strong>Quyết định tự động:</strong> kết quả của AI chỉ là ước tính để tham khảo. CaloScan không dùng kết quả này để đưa ra quyết định có hậu quả pháp lý đối với bạn.</li>
+      </ul>
+
+      <h2>12. Độ tuổi người dùng</h2>
+      <p>CaloScan dành cho người từ 18 tuổi trở lên. Chúng tôi không chủ đích thu thập dữ liệu của người dưới 18 tuổi. Nếu bạn cho rằng một người dưới 18 tuổi đã gửi dữ liệu qua ứng dụng, hãy liên hệ để chúng tôi hướng dẫn cách xóa.</p>
+
+      <h2>13. Lưu ý về sức khỏe</h2>
+      <p>CaloScan không phải là thiết bị y tế và không chẩn đoán, điều trị, chữa khỏi hay ngăn ngừa bất kỳ bệnh nào. Lượng calo và dinh dưỡng là ước tính do AI tạo ra, có thể sai lệch do chất lượng ảnh, khẩu phần, nguyên liệu và cách chế biến.</p>
+      <p>Hãy hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng trước khi thay đổi chế độ ăn uống hoặc luyện tập.</p>
+
+      <h2>14. Thay đổi chính sách</h2>
+      <p>Chúng tôi có thể cập nhật chính sách này khi ứng dụng thay đổi chức năng, cách xử lý dữ liệu hoặc dịch vụ bên thứ ba. Bản mới được đăng tại trang này kèm ngày cập nhật.</p>
+
+      <h2>15. Liên hệ</h2>
+      <div class="contact-box">
+        <p><strong>Nhà phát triển:</strong> chihainow</p>
+        <p><strong>Email:</strong> <a href="mailto:ds.nguyenchihai@gmail.com">ds.nguyenchihai@gmail.com</a></p>
+        <p><strong>Website:</strong> <a href="https://caloscan.ap.vn">https://caloscan.ap.vn</a></p>
+        <p><strong>Quốc gia:</strong> Việt Nam</p>
+      </div>
+    </article>
+
+    <!-- ENGLISH VERSION -->
+    <article id="en" class="doc-card" lang="en">
+      <span class="doc-badge">English</span>
+      <h1>CaloScan Privacy Policy</h1>
+      <p class="updated">Last updated: 1 January 2027</p>
+      <div class="lang-note">
+        Bản tiếng Việt ở phía trên. <a href="#vi">← Về bản tiếng Việt</a>
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>CaloScan is an Android app that recognises food and drinks in photos, estimates calories, suggests a daily calorie intake and offers workout guidance. The app is provided by the developer chihai (Vietnam).</p>
+      <p>This policy explains what data CaloScan handles, why, who receives it and what choices you have. You do not need to register or sign in to use CaloScan. The app has no server of its own that stores your data.</p>
+      <p>This policy applies to version 1.0.9 and later. Older versions may also use Google AdMob to show banner ads. AdMob collects approximate location, app interactions, diagnostics, crash logs and device identifiers. Those versions also do not have the consent questions described in sections 3 and 4. We recommend updating to the latest version.</p>
+
+      <h2>2. Data you choose to provide</h2>
+      <p>You decide whether to provide the data below. If you do not, the related feature may not work.</p>
+      <ul>
+        <li><strong>Photos:</strong> photos of food and drinks that you take or choose from your gallery.</li>
+        <li><strong>Content you enter:</strong> names of dishes and drinks, ingredients and notes.</li>
+        <li><strong>Personal information:</strong> name, age and gender.</li>
+        <li><strong>Health information:</strong> height, weight, weight history, calorie and water goals, and meal history.</li>
+        <li><strong>Fitness information:</strong> activity level.</li>
+      </ul>
+      <p>This data is used only for the app’s features: recognising food, estimating calories and nutrition, and calculating a suggested calorie intake. We do not use it for advertising and we do not sell it.</p>
+
+      <h2>3. Advertising</h2>
+      <p>CaloScan shows ads to free users through Unity LevelPlay and Unity Ads. There are two kinds: banner ads, and ads you can choose to watch to earn more scans. The app does not load ads for Premium users.</p>
+      <p>When running, these services may automatically collect and share:</p>
+      <ul>
+        <li><strong>Approximate location</strong>, which may be inferred from your IP address.</li>
+        <li><strong>App interactions and activity</strong>, such as usage time and viewing or tapping ads.</li>
+        <li><strong>Diagnostics</strong>, such as app performance.</li>
+        <li><strong>Device or other identifiers</strong>, such as the Android advertising ID.</li>
+        <li><strong>Personal identifiers and purchase history</strong>, as disclosed by Unity Ads.</li>
+      </ul>
+      <p>This data is used for advertising or marketing, analytics, delivering ads in the app, fraud prevention, security and compliance. CaloScan does not send your food photos, name or health information to Unity.</p>
+
+      <h3>Users in the European Economic Area, the UK and Switzerland</h3>
+      <p>The app asks for your choice before it starts Unity LevelPlay. To decide whether it needs to ask, the app checks the country of your mobile network, the country of your SIM and your time zone. This check happens only on your phone.</p>
+      <ul>
+        <li><strong>If you agree:</strong> Unity and its advertising partners may store and read data on your device, such as your advertising ID, IP address and how you interact with ads. They use it to choose ads that suit you, measure results and prevent fraud.</li>
+        <li><strong>If you decline or have not answered:</strong> Unity LevelPlay does not start and the app does not load ads. You still get 5 free scans every day, but you cannot earn more scans by watching ads.</li>
+        <li><strong>If you want to change your choice:</strong> open Settings and select <strong>Privacy options</strong>. When you change to decline, the banner is hidden at once and the app stops loading new ads. If LevelPlay is already running, the app tells it that you have withdrawn consent. From the next time you open the app, LevelPlay does not start.</li>
+      </ul>
+      <p>Your choice and the time you made it are stored only on your phone. Premium users are not asked when they open the app, because the app does not load ads for them.</p>
+      <p>The list of advertising partners is in section 13 of <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity’s Game Player and App User Privacy Policy</a>.</p>
+
+      <h3>Users in other countries</h3>
+      <p>The app does not show the form, and it asks Unity to show only non-personalised ads. The advertising services may still collect the data listed at the start of this section.</p>
+
+      <h2>4. Processing by Google Gemini</h2>
+      <p>CaloScan sends data from your phone to Google Gemini through Firebase AI Logic, a Google service, in these cases:</p>
+      <ul>
+        <li><strong>When you scan food:</strong> a reduced-size photo, the dish name you entered (if any) and your selected language.</li>
+        <li><strong>When you calculate a suggested calorie intake:</strong> name, gender, age, height, current weight, activity level and your selected language. In the European Economic Area, the UK and Switzerland, the app sends this only if you agree.</li>
+        <li><strong>When you switch to a language that needs AI translation:</strong> interface text or your latest results, such as dish names, ingredients and advice.</li>
+      </ul>
+      <p>To prevent unauthorised access to the AI service, the app uses Firebase App Check with Google’s reCAPTCHA Enterprise. This tool may process your IP address, device identifiers, device integrity information, app interactions and information about some apps installed on your phone. This data is used to detect abuse and for security.</p>
+      <p>Google may store and log the content you send to Gemini to detect abuse and comply with the law. CaloScan uses the paid service of the Gemini API. Under the terms of that service, Google does not use the content you send or the results to improve its products.</p>
+      <p>Please do not send photos that show faces, documents or private information unrelated to food. You can enter a nickname instead of your real name.</p>
+      <p>See the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Gemini API terms</a>.</p>
+
+      <h3>Consent to send body measurements in the European Economic Area, the UK and Switzerland</h3>
+      <p>The first time you calculate a suggested calorie intake, the app asks whether you agree to send your name, age, gender, height, weight and activity level to Google Gemini. Height and weight may count as health data.</p>
+      <ul>
+        <li><strong>If you agree:</strong> the app sends this data to Gemini to calculate your suggested calorie intake.</li>
+        <li><strong>If you decline:</strong> the app uses a formula on your phone and does not send this data to Gemini. It also does not send your saved calorie advice to Gemini for translation when you change language.</li>
+        <li><strong>If you close the question without choosing:</strong> the app does not calculate and does not send this data.</li>
+        <li><strong>If you want to change your choice:</strong> open Settings and select <strong>Privacy options</strong>. When you withdraw consent, the app stops sending this data from then on. This does not delete data that has already been sent.</li>
+      </ul>
+      <p>Your choice and the time you made it are stored only on your phone. This choice does not cover the food photos you choose to scan.</p>
+
+      <h2>5. Who receives data</h2>
+      <ul>
+        <li><strong>Google Gemini and Firebase</strong> receive the data in section 4 to provide the feature you request and to protect the service. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a>.</li>
+        <li><strong>Unity LevelPlay, Unity Ads and Unity’s advertising partners</strong> receive the data in section 3 to show and measure ads. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity’s Game Player and App User Privacy Policy</a>.</li>
+        <li><strong>YouTube</strong> provides the playlists and videos in the Workout tab. When you open this tab, YouTube receives your device’s IP address. When you play a video, the app loads the YouTube player and YouTube may set cookies. CaloScan does not send your name, photos or body information to YouTube.</li>
+        <li><strong>Google Play</strong> checks for updates when you open the app and processes Premium purchases.</li>
+      </ul>
+      <p>We may also disclose data when the law requires it. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+
+      <h2>6. CaloScan Premium</h2>
+      <p>CaloScan Premium is a monthly or yearly subscription that renews automatically until you cancel. The app does not load ads for Premium users. The price is shown before you buy.</p>
+      <p>Google Play processes payments. CaloScan does not receive your card number or bank details. The app receives only the transaction information it needs from Google Play, such as subscription status and a transaction identifier, to unlock Premium.</p>
+      <p>You can cancel in Google Play subscriptions. Uninstalling the app does not cancel your subscription.</p>
+
+      <h2>7. Camera and photo access</h2>
+      <p>The camera is used to take photos of food and drinks. You can also choose photos already on your phone. Only the photos you choose to analyse are sent. You can change the app’s permissions in Android Settings.</p>
+
+      <h2>8. Storage and deletion</h2>
+      <ul>
+        <li><strong>On your phone:</strong> the app stores your profile and suggested calorie results, meal history with the photos you saved, weight history, selected language, remaining scans, Premium status, your choices about ads and about sending body measurements with the time you made them, and a Gemini API key if you entered one in an older version. This data is kept in the app’s private storage.</li>
+        <li><strong>How long it stays on your phone:</strong> with no time limit, until you clear the app’s data in Android Settings or uninstall the app. The app does not delete data automatically by date.</li>
+        <li><strong>Backups:</strong> if you turn on Android backup, the operating system may back up the app’s data to your own Google Drive. You can turn off backup or delete the backup in Android and Google Drive settings.</li>
+        <li><strong>At Google:</strong> storage periods and deletion for Gemini, Firebase, YouTube and Google Play follow Google’s terms and policies.</li>
+        <li><strong>At Unity:</strong> storage periods and deletion for LevelPlay and Unity Ads follow Unity’s policy.</li>
+      </ul>
+
+      <h2>9. Security</h2>
+      <p>Data is encrypted in transit. However, no system is completely secure, so please consider this before you send sensitive information.</p>
+
+      <h2>10. Your rights and choices</h2>
+      <ul>
+        <li><strong>Delete data on your phone:</strong> clear the app’s data in Android Settings or uninstall the app.</li>
+        <li><strong>Questions and requests about your data:</strong> email <a href="mailto:ds.nguyenchihai@gmail.com">ds.nguyenchihai@gmail.com</a>. We do not keep a copy of your data on a server of our own, so we cannot view or delete data on your phone remotely. We will explain how to delete it and how to contact Google or Unity about the data they handle.</li>
+        <li><strong>Stop sending data to the AI:</strong> do not take or upload photos, or do not enter body information. In the European Economic Area, the UK and Switzerland, you can decline to send body measurements in CaloScan’s Settings, under <strong>Privacy options</strong>.</li>
+        <li><strong>Control ads:</strong> reset or delete your advertising ID in Android Settings. You can also tap the privacy icon on a Unity ad to see data and options. In the European Economic Area, the UK and Switzerland, you can change your choice in CaloScan’s Settings, under <strong>Privacy options</strong>.</li>
+      </ul>
+
+      <h2>11. More information for users in Europe, the UK and Switzerland</h2>
+      <ul>
+        <li><strong>Who is responsible for the app:</strong> the developer chihai, using the contact details in section 15. Unity and Google are responsible for the data they process for their own purposes.</li>
+        <li><strong>Legal bases:</strong> advertising and sending body measurements to Gemini rely on your consent. Other data sent to Gemini, such as food photos, is processed only to provide the feature you request. Abuse prevention protects the service.</li>
+        <li><strong>Withdrawing consent:</strong> you can withdraw your consent to ads or to sending body measurements at any time in Settings, under <strong>Privacy options</strong>. This does not affect processing that has already taken place.</li>
+        <li><strong>International transfers:</strong> Google and Unity may process data outside your country, including in the United States, under the safeguards described in their policies.</li>
+        <li><strong>Your rights:</strong> you can ask to access, correct, delete, restrict, object to or transfer your data as provided by applicable law. You can also complain to the data protection authority where you live.</li>
+        <li><strong>Automated decisions:</strong> AI results are estimates for reference only. CaloScan does not use them to make decisions that have legal effects on you.</li>
+      </ul>
+
+      <h2>12. Age</h2>
+      <p>CaloScan is for people aged 18 and over. We do not knowingly collect data from anyone under 18. If you believe that someone under 18 has sent data through the app, please contact us and we will explain how to delete it.</p>
+
+      <h2>13. Health notice</h2>
+      <p>CaloScan is not a medical device and does not diagnose, treat, cure or prevent any medical condition. Calorie and nutrition figures are AI estimates and may be inaccurate because of photo quality, portion size, ingredients and cooking methods.</p>
+      <p>Please consult a doctor or nutrition professional before changing your diet or exercise.</p>
+
+      <h2>14. Changes to this policy</h2>
+      <p>We may update this policy when the app’s features, data handling or third-party services change. The new version is posted on this page with its update date.</p>
+
+      <h2>15. Contact</h2>
+      <div class="contact-box">
+        <p><strong>Developer:</strong> chihainow</p>
+        <p><strong>Email:</strong> <a href="mailto:ds.nguyenchihai@gmail.com">ds.nguyenchihai@gmail.com</a></p>
+        <p><strong>Website:</strong> <a href="https://caloscan.ap.vn">https://caloscan.ap.vn</a></p>
+        <p><strong>Country:</strong> Vietnam</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span><strong>CaloScan</strong> · caloscan.ap.vn</span>
+      <div class="footer-links">
+        <a href="../">Trang chủ</a>
+        <a href="https://play.google.com/store/apps/details?id=com.aistudio.caloscan.vnkmz" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="mailto:ds.nguyenchihai@gmail.com">Liên hệ</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
